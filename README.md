@@ -1,73 +1,110 @@
-# React + TypeScript + Vite
+# Smart Search Reader 🔍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Progressive Web App (PWA) built with React, TypeScript, and Tailwind CSS that allows users to search, highlight, and navigate through text efficiently.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔎 Real-time text search
+- 🎯 Highlight matching keywords
+- ⬆️⬇️ Navigate between search results
+- 💡 Autocomplete suggestions
+- 📱 Fully responsive UI
+- ⚡ Fast and lightweight
+- 🌐 Offline support with PWA
+- 🔄 Auto-updating Service Worker
+- 🎨 Modern UI built with Tailwind CSS
+- 🛡️ Type-safe code with TypeScript
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- vite-plugin-pwa
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🚀 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Clone the repository
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/Ali-RshM/Smart-Search-Reader.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Install dependencies
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
 ```
+
+### Run development server
+
+```bash
+npm run dev
+```
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+│   ├── Header.tsx
+│   ├── SearchBar.tsx
+│   ├── HighlightedText.tsx
+│   └── EmptyState.tsx
+│
+├── hooks/
+│   └── useSearch.ts
+│
+├── data/
+│   └── sampleText.ts
+│
+├── types/
+│   └── index.ts
+│
+├── App.tsx
+└── main.tsx
+```
+
+---
+
+## 📱 PWA Support
+
+This application can be installed on desktop and mobile devices and continues to work offline thanks to Service Worker caching.
+
+---
+
+## 🎯 Key Implementations
+
+- Custom React Hook for search logic
+- Dynamic keyword highlighting
+- Match navigation with active state tracking
+- Suggestion generation from text content
+- Offline-first architecture
+- Responsive and accessible UI
+
+---
+
+## 👨‍💻 Author
+
+Ali Rashidi
+
+Frontend Developer
